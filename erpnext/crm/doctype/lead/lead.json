@@ -97,6 +97,7 @@
    "oldfieldname": "lead_name",
    "oldfieldtype": "Data",
    "read_only": 1,
+   "reqd": 1,
    "search_index": 1
   },
   {
@@ -517,7 +518,7 @@
  "idx": 5,
  "image_field": "image",
  "links": [],
- "modified": "2025-11-18 15:44:52.411891",
+ "modified": "2025-11-18 15:51:17.340467",
  "modified_by": "Administrator",
  "module": "CRM",
  "name": "Lead",
